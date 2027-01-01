@@ -15,7 +15,7 @@
     "sign": "web-ext sign --source-dir src --artifacts-dir dist-signed --channel unlisted"
   },
   "devDependencies": {
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "web-ext": "^10.8.0"
   },
   "author": "William Jiménez",
