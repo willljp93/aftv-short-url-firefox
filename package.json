@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "jsdom": "^31.0.1",
-    "web-ext": "^10.8.0"
+    "web-ext": "^10.10.0"
   },
   "author": "William Jiménez",
   "homepage": "https://github.com/willljp93/aftv-short-url-firefox#readme",
